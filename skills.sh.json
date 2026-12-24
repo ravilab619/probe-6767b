@@ -10,8 +10,5 @@
         "probe-6767b-v2"
       ]
     }
-  ],
-  "redirects": {
-    "probe-6767b": "probe-6767b-v2"
-  }
+  ]
 }
