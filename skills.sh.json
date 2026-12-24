@@ -4,10 +4,14 @@
   "groupings": [
     {
       "title": "Probe",
-      "description": "Probe skill group.",
+      "description": "Probe skills.",
       "skills": [
-        "probe-6767b"
+        "probe-6767b",
+        "probe-6767b-v2"
       ]
     }
-  ]
+  ],
+  "redirects": {
+    "probe-6767b": "probe-6767b-v2"
+  }
 }
